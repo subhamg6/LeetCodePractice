@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/subhamg6/LeetCodePractice/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/subhamg6/LeetCodePractice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/subhamg6/LeetCodePractice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/subhamg6/LeetCodePractice/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/subhamg6/LeetCodePractice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/subhamg6/LeetCodePractice/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/subhamg6/LeetCodePractice/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/subhamg6/LeetCodePractice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/subhamg6/LeetCodePractice/tree/master/0020-valid-parentheses) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/subhamg6/LeetCodePractice/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/subhamg6/LeetCodePractice/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/subhamg6/LeetCodePractice/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/subhamg6/LeetCodePractice/tree/master/0152-maximum-product-subarray) |
@@ -422,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0327-count-of-range-sum](https://github.com/subhamg6/LeetCodePractice/tree/master/0327-count-of-range-sum) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/subhamg6/LeetCodePractice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->

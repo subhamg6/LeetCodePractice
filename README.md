@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/subhamg6/LeetCodePractice/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0621-task-scheduler](https://github.com/subhamg6/LeetCodePractice/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/subhamg6/LeetCodePractice/tree/master/0622-design-circular-queue) |
+| [0630-course-schedule-iii](https://github.com/subhamg6/LeetCodePractice/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/subhamg6/LeetCodePractice/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/subhamg6/LeetCodePractice/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/subhamg6/LeetCodePractice/tree/master/0724-find-pivot-index) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/subhamg6/LeetCodePractice/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/subhamg6/LeetCodePractice/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0621-task-scheduler](https://github.com/subhamg6/LeetCodePractice/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/subhamg6/LeetCodePractice/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/subhamg6/LeetCodePractice/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/subhamg6/LeetCodePractice/tree/master/0767-reorganize-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/subhamg6/LeetCodePractice/tree/master/0977-squares-of-a-sorted-array) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/subhamg6/LeetCodePractice/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/subhamg6/LeetCodePractice/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0621-task-scheduler](https://github.com/subhamg6/LeetCodePractice/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/subhamg6/LeetCodePractice/tree/master/0630-course-schedule-iii) |
 | [0767-reorganize-string](https://github.com/subhamg6/LeetCodePractice/tree/master/0767-reorganize-string) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/subhamg6/LeetCodePractice/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Ternary Search
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/subhamg6/LeetCodePractice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0502-ipo](https://github.com/subhamg6/LeetCodePractice/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/subhamg6/LeetCodePractice/tree/master/0621-task-scheduler) |
+| [0630-course-schedule-iii](https://github.com/subhamg6/LeetCodePractice/tree/master/0630-course-schedule-iii) |
 | [0692-top-k-frequent-words](https://github.com/subhamg6/LeetCodePractice/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/subhamg6/LeetCodePractice/tree/master/0767-reorganize-string) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/subhamg6/LeetCodePractice/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
